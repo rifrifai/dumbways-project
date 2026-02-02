@@ -1,0 +1,15 @@
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/obj/Debug/net10.0/ConsoleApp.GeneratedMSBuildEditorConfig.editorconfig
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/obj/Debug/net10.0/ConsoleApp.AssemblyInfoInputs.cache
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/obj/Debug/net10.0/ConsoleApp.AssemblyInfo.cs
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/obj/Debug/net10.0/ConsoleApp.csproj.CoreCompileInputs.cache
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/obj/Debug/net10.0/ConsoleApp.sourcelink.json
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/bin/Debug/net10.0/ConsoleApp
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/bin/Debug/net10.0/ConsoleApp.deps.json
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/bin/Debug/net10.0/ConsoleApp.runtimeconfig.json
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/bin/Debug/net10.0/ConsoleApp.dll
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/bin/Debug/net10.0/ConsoleApp.pdb
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/obj/Debug/net10.0/ConsoleApp.dll
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/obj/Debug/net10.0/refint/ConsoleApp.dll
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/obj/Debug/net10.0/ConsoleApp.pdb
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/obj/Debug/net10.0/ConsoleApp.genruntimeconfig.cache
+/home/rifdev/Projects/dumbways/dumbways-project/ConsoleApp/obj/Debug/net10.0/ref/ConsoleApp.dll
